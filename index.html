@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Offer — Your Brand Name</title>
+  <meta name="description" content="Watch our short video and claim your free offer today." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. HERO COVER IMAGE WITH TEXT
+       To swap image: replace assets/hero-cover.jpg (keep the same filename)
+       ===================================================================== -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">Free Exclusive Access</span>
+      <h1>Your Compelling Headline Goes Right Here</h1>
+      <p>A short, clear subheadline explaining the exact value visitors get when they watch the video below.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===================================================================
+         2. EMBEDDED VIDEO OF FREE OFFER (Below Hero Image)
+         - Video file: replace assets/offer-video.mp4
+         - Video cover/thumbnail: replace assets/video-cover.jpg
+         =================================================================== -->
+    <section class="video-section" aria-label="Free Offer Video">
+      <div class="video-wrapper">
+        <!-- OPTION A: Local MP4 video -->
+        <video controls playsinline preload="metadata" poster="assets/video-cover.jpg">
+          <source src="assets/offer-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- OPTION B: Want to embed a YouTube video instead?
+             Delete the <video> block above and uncomment the <iframe> below:
+        <iframe
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          title="Free Offer Video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+        -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. BRIEF DESCRIPTION OF THE OFFER + 4. CONTACT BUTTONS
+         =================================================================== -->
+    <section class="offer-card">
+      <h2>Claim Your Free Offer Today</h2>
+      <p>
+        Here is a brief, punchy summary of what your free offer includes, who it is for, and how fast they will get results. Reach out directly below to get started.
+      </p>
+
+      <div class="cta-group">
+        <!-- WHATSAPP BUTTON: Replace 2348000000000 with your phone number (country code + number, no + or spaces) -->
+        <a
+          href="https://wa.me/2348000000000?text=Hi!%20I%20just%20watched%20your%20video%20and%20would%20like%20to%20claim%20the%20free%20offer."
+          class="btn btn-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+          </svg>
+          Chat on WhatsApp
+        </a>
+
+        <!-- EMAIL BUTTON: Replace you@example.com with your actual email address -->
+        <a
+          href="mailto:you@example.com?subject=Free%20Offer%20Inquiry&body=Hi%2C%20I%20would%20love%20to%20learn%20more%20about%20your%20free%20offer."
+          class="btn btn-email"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+          Send an Email
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. IMAGE + 6. MORE TEXT SECTION
+         To swap image: replace assets/feature-image.jpg (keep same filename)
+         =================================================================== -->
+    <section class="details-section">
+      <div class="feature-image-box">
+        <img src="assets/feature-image.jpg" alt="Showcase of the offer or product" loading="lazy" />
+      </div>
+
+      <div class="more-text">
+        <h3>Why This Works (And What Happens Next)</h3>
+        <p>
+          Use this space to share more details, your story, or bullet-free explanations that build trust with your visitor. Keep paragraphs short and easy to scan on mobile screens.
+        </p>
+        <p>
+          You can explain how simple the process is, answer common questions, or highlight what makes your offer unique before visitors scroll back up or tap one of the contact buttons.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
