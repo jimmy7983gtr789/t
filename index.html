@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Personal Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <!-- Profile & Short Description -->
+    <section class="profile" aria-label="About">
+      <img
+        src="assets/profile.jpg"
+        alt="Portrait of Alex Rivera"
+        class="avatar"
+      />
+      <p class="bio">
+        Product designer and builder crafting calm, practical tools and small-batch goods.
+      </p>
+    </section>
+
+    <!-- Headline -->
+    <h1 class="headline">Thoughtful work, shared directly.</h1>
+
+    <!-- Video Placeholder with 3s Countdown, Autoplay, Frame Thumbnail & Anti-Download Guard -->
+    <section class="video-section" aria-label="Featured video">
+      <div class="video-frame" oncontextmenu="return false;">
+        <video
+          id="introVideo"
+          class="video-media"
+          src="assets/intro.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          controlslist="nodownload noremoteplayback"
+          disablepictureinpicture
+        ></video>
+        <div id="countdownBadge" class="countdown-badge" aria-live="polite">
+          3s
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action + Gmail & WhatsApp Buttons -->
+    <section id="contactSection" class="cta-section" aria-label="Direct contact">
+      <p class="cta-text">Have a question or want to work together? Send a message directly.</p>
+      <div class="cta-actions">
+        <a
+          id="gmailLink"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@example.com&su=Hello%20Alex"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gmail"
+        >
+          Gmail
+        </a>
+        <a
+          id="whatsappLink"
+          href="https://wa.me/1234567890?text=Hi%20Alex%2C%20I%20reached%20out%20from%20your%20page."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp"
+        >
+          WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- Product Showcase + Description Field + Scroll-to-Contact Button -->
+    <section class="product-section" aria-label="Featured product">
+      <div class="product-card">
+        <img
+          src="assets/product.jpg"
+          alt="Field Notebook Edition 01"
+          class="product-image"
+        />
+        <div class="product-body">
+          <label for="productNote" class="product-label">Product note</label>
+          <textarea
+            id="productNote"
+            class="product-input"
+            rows="3"
+          >Field Notebook No. 01 — Heavyweight 120gsm cream paper, stitched binding, and pocket-ready dimensions for daily notes.</textarea>
+          <button type="button" id="sendMessageBtn" class="btn btn-primary">
+            Send a message
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
